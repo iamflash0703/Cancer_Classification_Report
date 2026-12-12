@@ -15,8 +15,6 @@ AUTHOR: Shovit Nayak
 # ==============================================================================
 # STEP 0: IMPORT ALL LIBRARIES
 # ==============================================================================
-# Think of imports like "opening your toolbox" before starting work.
-# We are telling Python: "Hey, I need these tools. Go get them."
 
 import pandas as pd           # pd = "pandas". For handling tables/data like Excel
 import numpy as np            # np = "numpy". For math, numbers, arrays
