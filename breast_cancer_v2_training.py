@@ -1,6 +1,6 @@
 """
 ================================================================================
-BREAST CANCER CLASSIFICATION v2 — PRODUCTION READY
+BREAST CANCER CLASSIFICATION v2 
 ================================================================================
 Dataset: Wisconsin Breast Cancer (REAL clinical data, 569 patients, 30 features)
 Goal: Build a deployable clinical AI that predicts if a tumor is cancerous
